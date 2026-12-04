@@ -6,7 +6,7 @@ mobile wallets such as EVC Plus, ZAAD and SAHAL in Somalia and East Africa.
 It plugs into the Moodle **Payments subsystem**, so it works with every feature that charges money,
 for example **Enrolment on payment** (`enrol_fee`).
 
-Author: **Nadeem Sheikh**. License: GPL v3 or later.
+License: GPL v3 or later.
 
 > Status: beta. Tested with PHPUnit against Moodle 4.5 LTS on PostgreSQL. Not yet tested against
 > the live WaafiPay sandbox, because that needs merchant credentials.
